@@ -19,3 +19,8 @@ As a user I want to see the contents of my notes
 As a user I want to find the note I'm looking for via search, filtering, and sorting.
 
 As a user I want reminders of certain notes.
+
+===
+
+original doc:
+https://docs.google.com/document/d/13ZXvJ76r0ag8NZdyR3bzC1IUygin24Oo6B_5KaJ6lH8/edit
