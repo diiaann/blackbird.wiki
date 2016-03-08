@@ -1,8 +1,12 @@
 # Views
 
 ## Phase 1
-- home/list view - swipe item for actions like Pocket - delete, share
-- single list view - swipe item for actions like Pocket - delete, share, archive
+- home/list view 
+  - swipe item for actions like Pocket - delete, share
+  - show archived lists view
+- single list view 
+  - swipe item for actions like Pocket - delete, share, archive
+  - show archived notes view
 - note view
 - note view - edit (do we need this if clicking on text or clicking x on image or map edits?)
 - FAB view
