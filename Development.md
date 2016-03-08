@@ -7,9 +7,7 @@
 - note view - edit (do we need this if clicking on text or clicking x on image or map edits?)
 - FAB view
 - search (pull to search)
-- force touch to reorder things
-
-table needs to be in edit mode to reorder; you can leave the table in edit mode if you want it reorderable all the time. 
+- reorder things (table needs to be in edit mode to reorder; you can leave the table in edit mode if you want it reorderable all the time.)
 
 ## Phase 2
 - schedule note (notifications)
